@@ -5,7 +5,7 @@ export default function  Home() {
   const nav=useNavigate();
   return (
     <>
-    <div> Home
+    <div>this is home page
       <button onClick={()=>nav("/sdm") }>About</button>
       <button onClick={()=>nav("/pd")}>Products</button>
       <button onClick={()=>nav("/st")}>State</button>
